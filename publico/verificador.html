@@ -52,7 +52,7 @@
                                 <span>SRIDEC2026150426036</span>
                             </div>
                             <p></p>
-                            <div>19-may-2026
+                            <div id="fechaConsulta">19-may-2026
                             </div>
                         </div>
                         <br />
@@ -120,6 +120,18 @@
     <script type="text/javascript" src="js/jquery.js"></script>
     <script type="text/javascript" src="js/core.js"></script>
     <script type="text/javascript" src="js/componentes.js"></script>
+    <script type="text/javascript">
+        (function () {
+            var meses = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+            var hoy = new Date();
+            var dia = String(hoy.getDate()).padStart(2, "0");
+            var mes = meses[hoy.getMonth()];
+            var anio = hoy.getFullYear();
+            var fechaFormateada = dia + "-" + mes + "-" + anio;
+            var el = document.getElementById("fechaConsulta");
+            if (el) { el.textContent = fechaFormateada; }
+        })();
+    </script>
 
 </body>
 
