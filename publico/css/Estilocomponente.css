@@ -1,0 +1,1413 @@
+/*!
+*Nombre: estilo_componentes.css
+*Descripcion: Hoja de estilo que define el disenio de componentes generales de la aplicacion 
+*Autor: edja220817
+*Copyright SRI 2018
+*
+!*/
+
+/*******************************Estilos generales*******************************/
+body .centrado-horizontal {
+    margin: 0 auto !important;
+    width: 50% !important;
+}
+
+body .centrado-horizontal input {
+    width: 100% !important;
+}
+
+body .ui-autocomplete {
+    width: 100% !important;
+}
+
+body .ui-autocomplete-panel {
+    max-height: 40% !important;
+}
+
+body .ui-accordion-header .ui-icon {
+    color: #ffffff !important;
+}
+
+body .ui-dialog-content.ui-widget-content {
+    margin-top: 0px;
+    text-align: justify;
+}
+
+body .ui-widget-content .iconos-tabla .ui-icon {
+    color: #ffffff !important;
+}
+
+.fuente-letra-normal {
+    font-weight: inherit;
+}
+
+.ui-outputlabel span {
+    display: none;
+}
+
+.quita-bordes-panel>* {
+    border: none !important;
+}
+
+.elemento-oculto {
+    display: none;
+}
+
+.campoBloqueado {
+    opacity: 0.95;
+}
+
+.centrarComponente {
+    right: -50%;
+}
+
+.titulo {
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.subtitulo {
+    font-weight: normal !important;
+    font-size: 18px;
+}
+
+.texto-secundario {
+    font-weight: normal;
+    font-size: 16px;
+}
+
+.tamanioBotonesGeneral {
+    width: 150px !important;
+}
+
+body .tamanioBotones100 {
+    width: 100px !important;
+    height: 33px !important;
+}
+
+body .tamanioBotones125 {
+    width: 125px !important;
+    height: 33px !important;
+}
+
+body .espacioEntreBotones {
+    width: 10px;
+}
+
+.tamanioBotoneComprobante {
+    width: 200px !important;
+}
+
+.tamanioAncho100 {
+    width: 100% !important;
+}
+
+.sinMargen {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+
+.sinMargenIzquierdo {
+    margin-left: 0px !important;
+    padding-left: 0px !important;
+}
+
+.conMargenIzquierdo {
+    margin-left: 30px;
+}
+
+.menosMargenIzquierdo {
+    margin-left: -30px !important;
+}
+
+.textoJustificado {
+    text-align: justify;
+}
+
+body .ui-dialog-content.ui-widget-content .tituloCentrado {
+    margin-top: 0px;
+    text-align: center;
+}
+
+.tituloRemision .ui-dialog .ui-dialog-titlebar {
+    display: none !important;
+}
+
+.detalles-cuentas .ui-fieldset .ui-fieldset-legend .ui-fieldset-toggler {
+    margin-left: 30px;
+    margin-top: 2px;
+    border-radius: 10%;
+    width: 12px;
+    height: 12px;
+    font-size: 12px;
+}
+
+/* oculto en la pantalla pero consumiendo el espacio */
+.oculto {
+    visibility: hidden !important;
+}
+
+div.oculto {
+    visibility: hidden !important;
+}
+
+/* oculto en la pantalla pero sin consumir espacio de fila */
+.oculto-grid {
+    visibility: hidden !important;
+    height: 0 !important;
+    width: 0 !important;
+    padding: 0 !important;
+    border: none;
+}
+
+div.oculto-grid {
+    visibility: hidden !important;
+    height: 0 !important;
+    width: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    border-style: none !important;
+}
+
+.padding-detalle {
+    padding-top: 6px;
+}
+
+div.padding-detalle {
+    padding-top: 6px;
+}
+
+/* no se muestra en la pantalla y no consume espacio de la pantalla de aplicar */
+.no-mostrar {
+    display: none !important;
+}
+
+div.no-mostrar {
+    display: none !important;
+}
+
+div.sinBorde {
+    border: none;
+    padding: 0px;
+}
+
+div.no-padding {
+    padding: 0px !important;
+}
+
+.min-tamanio-som {
+    min-width: auto !important;
+}
+
+.texto-justificado {
+    text-align: justify;
+}
+
+.estiloFiltro label {
+    color: white !important;
+}
+
+/**********************************Estilos mensajes***********************/
+body .divError .ui-fieldset .ui-fieldset-legend .ui-fieldset-toggler {
+    background-color: #D73747;
+    color: #E7EAEE;
+}
+
+body .divError .ui-fieldset .ui-fieldset-legend .ui-fieldset-toggler:hover {
+    background-color: #F3AAB6;
+    color: #E7EAEE;
+}
+
+body .divAdvertencia .ui-fieldset .ui-fieldset-legend .ui-fieldset-toggler {
+    background-color: #FECE56;
+    color: #E7EAEE;
+}
+
+body .divAdvertencia .ui-fieldset .ui-fieldset-legend .ui-fieldset-toggler:hover {
+    background-color: #976707;
+    color: #E7EAEE;
+}
+
+.mensajeConfirmacion {
+    width: 100%;
+    padding-bottom: 10px;
+}
+
+.ui-message-error-icon {
+    color: #e62a10 !important;
+    background-color: transparent !important;
+    font-size: 20px !important;
+}
+
+body .ui-message.ui-message-error {
+    background-color: transparent;
+    border-color: transparent;
+    color: #e62a10;
+}
+
+.ui-message-info,
+.ui-message-error,
+.ui-message-warn,
+.ui-message-fatal {
+    margin: 0 0px !important;
+}
+
+.margenIzquierdo {
+    padding-left: 20px;
+}
+
+.estiloItemsMensajes {
+    color: #434A54;
+    padding-bottom: 10px;
+}
+
+/*******************************Estilos cabecera*******************************/
+.pasos-cabecera-declaracion {
+    width: 100%;
+    padding-top: 20px;
+    border: none;
+}
+
+.pasos-cabecera-declaracion-texto {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.cabecera-texto-derecha {
+    text-align: right !important;
+}
+
+.cabecera-texto-izquierda {
+    text-align: left;
+}
+
+.cabecera-texto-centrado {
+    text-align: center;
+}
+
+.cabecera-grid-formulario {
+    border: none;
+}
+
+.labelCabecera {
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.labelCabeceraReporte {
+    font-weight: bold;
+    font-size: 11px;
+    font-family: "Roboto", "Helvetica Neue", sans-serif !important;
+}
+
+.datoCabecera {
+    font-size: 16px;
+}
+
+.datoCabeceraReporte {
+    font-size: 14px;
+    font-family: "Roboto", "Helvetica Neue", sans-serif !important;
+}
+
+.spacerCabecera {
+    width: 100%;
+    height: 10px;
+    border: 0px;
+}
+
+div .cabecera-declaracion div {
+    padding: .65em;
+}
+
+/*******************************Estilos validacion ruc*******************************/
+.verificador-ruc {
+    color: red;
+    font-size: 18px;
+}
+
+.verificador-ruc-espacio {
+    width: 100%;
+    height: 50px;
+}
+
+/******************Estilos para el componente de informacion fiscal*********/
+.boton-flotante {
+    position: fixed;
+    top: 60px;
+    background-color: #FFA424;
+    padding: 8px 10px;
+    color: #434A54;
+    width: 200px;
+    right: 45%;
+    cursor: pointer;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+    height: 20px;
+    z-index: 800;
+    text-align: center;
+}
+
+.boton-flotante label {
+    cursor: pointer;
+}
+
+.boton-flotante:hover {
+    background-color: #C82F1B;
+    color: #ffffff;
+}
+
+.boton-flotante-margen {
+    margin-top: 2px !important;
+}
+
+.plus {
+    color: white;
+    position: absolute;
+    top: 42%;
+    display: block;
+    bottom: 0;
+    left: 10px;
+    right: 0;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    line-height: 55px;
+    animation: plus-out 0.3s;
+    transition: all 0.3s;
+    width: 20px;
+    height: 25px;
+    opacity: 0.3;
+}
+
+.notificacionBar {
+    position: fixed;
+    width: 82%;
+    border: 1px solid #d5d5d5;
+    background: #fff;
+    color: #222;
+    opacity: 0.9;
+    padding: 10px 0 0 10px;
+    z-index: 801;
+    top: 0px;
+    box-shadow: -1px 2px 20px 8px #7b7b7b;
+    display: none;
+}
+
+.cerrarPanelNotificacion {
+    float: right;
+    padding: 15px;
+    border-bottom-right-radius: 3px;
+}
+
+.boton-info-fiscal {
+    text-align: center;
+}
+
+.contenidoPanelNotificacion {
+    padding: 15px;
+}
+
+.estilo-scroll-panel {
+    height: 250px !important;
+}
+
+.borde-panel {
+    border-color: #434A54;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 5px 5px 5px 5px;
+}
+
+.margenIzquierdoInformacionFiscal {
+    padding-left: 5px;
+}
+
+.estiloLetraTablaTituloRegistro {
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/*.cabeceraPanelDiv {
+	background-color: #1d799a;
+	text-align: center;
+	color: white;
+	padding: 0.2em !important;
+}*/
+.panel-div-ventas {
+    order: 1;
+    flex: auto;
+    padding: 15px;
+}
+
+.panel-div-nota-credito {
+    order: 2;
+    flex: auto;
+    padding: 15px;
+}
+
+.panel-div-nota-compras {
+    order: 3;
+    flex: auto;
+    padding: 15px;
+}
+
+.panel-div-nota-retenciones {
+    order: 4;
+    flex: auto;
+    padding: 15px;
+}
+
+.panel-div-ventas .info-fiscal-cabecera {
+    background-color: #FFC000;
+    text-align: center;
+    color: white;
+    padding: 0.2em !important;
+}
+
+.panel-div-nota-credito .info-fiscal-cabecera {
+    background-color: #FFC000;
+    text-align: center;
+    color: white;
+    padding: 0.2em !important;
+}
+
+.panel-div-nota-compras .info-fiscal-cabecera {
+    background-color: #4BACC6;
+    text-align: center;
+    color: white;
+    padding: 0.2em !important;
+}
+
+.panel-div-nota-retenciones .info-fiscal-cabecera {
+    background-color: #4BACC6;
+    text-align: center;
+    color: white;
+    padding: 0.2em !important;
+}
+
+.contenedor-info-fiscal {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.fila-info-fiscal {
+    display: flex;
+    justify-content: space-between;
+}
+
+.divisor-bottom-div {
+    border-bottom: 1px solid;
+    border-bottom-color: #00000024;
+    padding: 0.15em !important;
+}
+
+.grid-contenido-secciones {
+    height: 32px;
+    font-size: 12px;
+}
+
+.ocultar-contenido div {
+    display: none;
+}
+
+/*********************Estilos del calendario*******************************/
+body .month-picker-month-table a {
+    background-color: #ffffff;
+    color: #434A54;
+}
+
+body .month-picker .ui-state-active {
+    background: orange;
+}
+
+body .month-picker-month-table a:hover {
+    background: #DAEEF6;
+}
+
+body .month-picker-title a {
+    color: #434A54;
+    background-color: #ffffff;
+}
+
+body .month-picker-title a:hover {
+    color: #434A54;
+    background-color: #ffffff;
+}
+
+.month-picker-previous a {
+    float: right !important;
+}
+
+.month-picker-next a {
+    float: left !important;
+}
+
+/****************************** estilos consultas **************************/
+body .boton-cambio-periodo .amber-btn {
+    color: #ffffff !important;
+}
+
+.boton-cambio-periodo {
+    width: 100%;
+    display: inline-block;
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#formPresentada\:tblGrupoObligacionSeleccion.ui-datatable tbody tr td {
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 10px;
+    padding-right: 3px;
+}
+
+/********************************Estilos perfilamiento************************/
+div.preguntas-perfilamiento {
+    padding: 0px;
+}
+
+div.respuestas-perfilamiento-interna {
+    display: flex;
+    align-items: center;
+}
+
+.radio-respuestas-perfilamiento-interna {
+    width: 100%;
+}
+
+.select-respuestas {
+    width: 95% !important;
+    max-width: 98% !important;
+    min-width: 10% !important;
+}
+
+.estilo-detalle-pregunta {
+    color: #434A54;
+    font-weight: bold;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+div .estilo-detalle-pregunta {
+    padding: .65em;
+}
+
+div .estilo-descripcion-pregunta {
+    padding: .65rem;
+}
+
+div div .preguntas-perfilamiento {
+    padding: .85em;
+}
+
+.estilo-descripcion-pregunta {
+    font-size: 12px;
+    display: none;
+    /*padding: 5px;*/
+    margin-left: 10px;
+}
+
+.estilo-icono-pregunta {
+    color: #4077BA;
+    vertical-align: text-bottom;
+    cursor: pointer;
+    text-align: center;
+    margin-left: 5px;
+    width: 25px;
+    height: 25px;
+    vertical-align: middle;
+}
+
+.estilo-icono-pregunta.fa-info-circle {
+    font-size: 22px;
+}
+
+.estilo-fila-perfilamiento-uno {
+    background-color: #E7EAEE;
+}
+
+.estilo-fila-perfilamiento-dos {
+    background-color: #ffffff;
+}
+
+.seccionPerfilador {
+    text-align: right !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+}
+
+.estilo-pregunta-padre-hija {
+    vertical-align: middle;
+}
+
+/****************************************Estilo Icono Play*******************************************/
+ul.boton-play {
+    list-style: none !important;
+}
+
+li.boton-play {
+    margin: 0;
+    padding: 0;
+    list-style: none !important;
+    position: absolute;
+    top: 0;
+    display: block;
+}
+
+a.boton-play {
+    width: 130px;
+    height: 80px;
+    display: block;
+    background: url("");
+    background-repeat: no-repeat !important;
+}
+
+a.boton-play:hover {
+    background: url("");
+    background-repeat: no-repeat !important;
+}
+
+/****************************************Estilo Pantalla Resumen*******************************************/
+.columna-alineacion-derecha .estilo-impuesto,
+body .valores-texto-derecha,
+body .valores-texto-derecha input {
+    text-align: right;
+}
+
+body .columna-centrado-horizontal .elemento-centrado {
+    text-align: center
+}
+
+body .valores-texto-derecha .eliminar-padding,
+body .columna-alineacion-derecha .eliminar-padding {
+    padding: 0px;
+}
+
+#seccion-cuentas div input {
+    width: 100%;
+}
+
+/****************************************Estilo Registro Cuenta******************************************/
+body .ui-dialog-content .div-registro-cuenta {
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+body .ui-dialog-content .div-registro-cuenta div {
+    padding: .45em;
+}
+
+#infoRegistroCuenta {
+    text-align: justify;
+    padding-right: 20px;
+    padding-left: 20px;
+    margin-bottom: 40px;
+}
+
+/**********************************Estilo pantalla pago **********************************************/
+body div .boton-resumen-valores {
+    background-color: #1D799A;
+    margin-top: 15px;
+}
+
+div .medio-pago-listado {
+    background-color: #0C4597;
+    text-align: center;
+    border: 1px;
+    color: white;
+    border: solid;
+    border-width: 1px
+}
+
+.texto-sin-negrita label {
+    font-weight: normal;
+}
+
+div #cuadro-resumen-debito {
+    border: solid;
+    border-width: 1px;
+    padding: 5px;
+    margin-top: 20px !important;
+}
+
+.ui-g.form-group>#cuadro-resumen-debito {
+    margin: 0px;
+}
+
+div .resumen-valores-pagar {
+    display: none;
+    margin-top: 20px;
+    width: 100%;
+    font-size: 14px;
+}
+
+div .resumen-valores-pagar .resumen-valores-pagar-titulo {
+    background-color: #0C4597;
+    text-align: center;
+    border-width: 1px;
+    color: white;
+    font-weight: bold;
+}
+
+.resumen-valores-pagar .resumen-valores-pagar-titulo .borde-superior {
+    border-top: solid;
+    border-width: 1px;
+}
+
+.borde-derecha {
+    border-right: solid;
+    border-width: 1px;
+}
+
+.borde-izquierda {
+    border-left: solid;
+    border-width: 1px;
+}
+
+.div-sin-padding {
+    padding: 0px !important;
+}
+
+div .resumen-valores-pagar .resumen-valores-pagar-texto div {
+    font-weight: normal;
+    overflow: hidden;
+}
+
+table tr .columna-moneda,
+.columna-moneda input {
+    text-align: right;
+}
+
+.ui-inputnumber.valor-utilizar input {
+    text-align: right;
+    float: right;
+}
+
+body div .padding-alinear-totales {
+    padding-right: 20px;
+}
+
+body .ui-datatable.ui-datatable-scrollable thead tr th {
+    color: #fff;
+    text-align: center;
+    background: #0C4597;
+}
+
+body .detalles-cuentas .ui-datatable-tablewrapper {
+    overflow: auto;
+    max-height: 200px;
+}
+
+body .detalles-cuentas .ui-datatable thead tr th {
+    top: 0;
+    z-index: 10;
+    position: sticky;
+}
+
+.seleccion-medio-pago {
+    width: 24px;
+    text-align: center;
+}
+
+div .ui-datatable-scrollable-header-box {
+    margin-right: 0px !important;
+}
+
+body .detalles-cuentas .ui-fieldset .ui-fieldset-legend {
+    width: 100%;
+}
+
+.ui-widget-content.default {
+    font-weight: bold;
+}
+
+body .ui-treetable thead tr th {
+    background-color: #0c4597;
+    color: #fff;
+}
+
+.ui-treetable table {
+    border-collapse: initial !important;
+    width: 100%;
+}
+
+.ui-treetable-selectable-node.default {
+    font-weight: normal;
+    width: 0px;
+    margin: 0px;
+}
+
+.ui-treetable-selectable-node tbody td span {
+    width: 0px;
+    margin: 0px;
+}
+
+body .ui-treetable tbody tr td .ui-treetable-toggler {
+    width: 0px;
+    margin: 0px;
+}
+
+.ui-treetable .ui-treetable-indent {
+    width: 0px;
+    height: 16px;
+    float: left;
+}
+
+div span.ui-icon.ui-icon-triangle-1-s.ui-c {
+    margin-top: -3px;
+}
+
+div .panel-externo {
+    display: flex;
+}
+
+.contenedor-saldos {
+    text-align: right;
+}
+
+.texto-secundario {
+    margin: 0px;
+    margin-left: 30px;
+    font-size: inherit;
+}
+
+.arbol-medios-pago {
+    border-collapse: initial !important;
+    width: 100%;
+}
+
+/*******************************Estilos resumen valor pago*******************************/
+div.cuadro {
+    border: 2px solid !important;
+    border-color: #AAB2BD !important;
+    border-radius: 6px !important;
+    text-align: center !important;
+}
+
+div.valor-pago {
+    color: #C82F1B !important;
+    font-weight: bold !important;
+    font-size: 20px !important;
+}
+
+div.total {
+    font-weight: bold !important;
+    font-size: 20px !important;
+}
+
+div.label-saldo {
+    font-weight: bold !important;
+    font-size: 15px !important;
+    text-align: right !important;
+}
+
+div.label-pendiente-cubrir {
+    color: #D73747 !important;
+    font-weight: bold !important;
+    font-size: 15px !important;
+    text-align: right !important;
+}
+
+div.total-debitar {
+    color: #434A54 !important;
+    font-weight: bold !important;
+    font-size: 15px !important;
+    text-align: right !important;
+}
+
+div.valor-diferencia {
+    color: #D73747 !important;
+    font-weight: bold !important;
+    font-size: 15px !important;
+    text-align: right !important;
+}
+
+div.borde-inferior {
+    border-top: 0px !important;
+    border-left: 0px !important;
+    border-right: 0px !important;
+    border-bottom: 1px solid !important;
+    border-color: #AAB2BD !important;
+}
+
+div.borde-inferior-reporte {
+    border-top: 0px !important;
+    border-left: 0px !important;
+    border-right: 0px !important;
+    border-bottom: 1px solid !important;
+    border-color: #AAB2BD !important;
+    padding: 0 !important;
+}
+
+div.borde-inferior>div {
+    border: 0px !important;
+}
+
+div.declaracion-procesada-ok {
+    font-size: 18px !important;
+    font-weight: bold !important;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 3px !important;
+    border-bottom: 1px
+}
+
+div.recordatorio {
+    font-size: 18px !important;
+    font-weight: bold !important;
+    background-color: #0C4597 !important;
+    color: white !important;
+    vertical-align: middle !important;
+    padding-top: 5px !important;
+    padding-bottom: 5px !important;
+    border-radius: 3px !important;
+}
+
+div.centrado-texto {
+    text-align: center;
+}
+
+.detalle-valor-a-pagar {
+    width: 100%;
+    text-align: center;
+}
+
+div.detalle-valor-a-pagar-oculto {
+    width: 100%;
+    text-align: center;
+    display: none;
+}
+
+.detalle-valor-a-pagar-oculto-boton {
+    margin-top: 15px;
+}
+
+i.recordatorio {
+    padding-right: 15px;
+    padding-left: 10px;
+    font-size: 30px !important;
+    vertical-align: middle !important;
+}
+
+i.verde {
+    color: #597e2e !important;
+    padding-right: 15px;
+    padding-left: 10px;
+    vertical-align: middle !important;
+    font-size: 30px !important;
+}
+
+.borde-panel-semitransparente {
+    border-color: #00000024;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 5px 5px 5px 5px;
+}
+
+.tamanio-componente-mitad {
+    width: 50%;
+}
+
+/*************************************Estilo PopUps *******************************************************/
+.modal-remision.ui-dialog .ui-dialog-titlebar {
+    display: flex;
+    justify-content: center;
+    font-size: 14px;
+}
+
+/*************************************Estilo impresion comprobante pago************************************/
+.resumen-institucion-financiera-titulo div {
+    background-color: #656D78;
+    color: #fff;
+    font-weight: normal;
+    text-align: center;
+    height: 100%;
+}
+
+.resumen-institucion-financiera-texto div {
+    border: 1px solid #e7eaee;
+    height: 100%;
+}
+
+.titulo-formas-pago {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 18px
+}
+
+/*#frmFlujoDeclaracion:outConfirmacionCorreo {
+	margin-top: 15px;
+}*/
+div .contenedor-div-centrado {
+    max-width: 154px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.imagen-medios-pagos {
+    width: 71px;
+    animation-duration: 16s;
+    animation-delay: -1s;
+    animation-name: iconos-medio-pago;
+    animation-iteration-count: infinite;
+    float: left;
+}
+
+.tabla-centrada {
+    text-align: center;
+}
+
+div .contenedor-div-centrado p {
+    font-weight: 700;
+    color: #434a54;
+    padding-top: 23px;
+    line-height: 24px;
+    font-size: 21px;
+    padding: 0px;
+}
+
+div .contenedor-div-centrado p a label {
+    color: #434a54;
+    cursor: pointer;
+}
+
+@ keyframes iconos-medio-pago {
+
+    0%,
+    100%,
+    50% {
+        -webkit-transform: rotate(0);
+        transform: rotate(0);
+    }
+
+    60%,
+    80% {
+        -webkit-transform: rotate(-40deg);
+        transform: rotate(-40deg);
+    }
+
+    70%,
+    90% {
+        -webkit-transform: rotate(-20deg);
+        transform: rotate(-20deg);
+    }
+}
+
+div .float-left {
+    float: left;
+}
+
+div .float-right {
+    float: right;
+}
+
+.mensajeMedioPago {
+    font-size: 15px;
+}
+
+.icon-color-rojo {
+    color: #D73747 !important;
+}
+
+.detalle-deudas-firmes {
+    text-decoration: underline;
+}
+
+.mensaje-deudas-firmes div {
+    border-radius: 0 !important;
+    background-color: #fece56 !important;
+    border-color: #fece56 !important;
+    color: #434a54 !important;
+}
+
+.certificado-declaracion-cabecera {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.certificado-declaracion-pie {
+    text-align: center
+}
+
+.detalle-certificado {
+    border: solid #d8d8d8;
+    border-width: 1px;
+}
+
+.detalle-certificado .etiqueta {
+    font-weight: bold;
+}
+
+.detalle-certificado-color {
+    background-color: rgb(231, 234, 238);
+}
+
+.ocultar-selectall .ui-selectcheckboxmenu-panel .ui-selectcheckboxmenu-header .ui-chkbox .ui-chkbox-box {
+    display: none;
+}
+
+.link-archivo-formulario-seccion {
+    margin-top: 18px;
+    text-align: right;
+    padding: 0px !important;
+    display: flex;
+    justify-content: space-between;
+}
+
+.link-archivo-formulario-seccion .texto-enlace-g {
+    position: relative;
+    vertical-align: middle;
+}
+
+.link-archivo-formulario-seccion div {
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+.link-archivo-formulario-seccion img {
+    vertical-align: middle;
+}
+
+.link-formulario-seccion {
+    margin-top: -10px;
+    text-align: right;
+    padding: 0px !important;
+}
+
+.link-formulario-seccion img {
+    vertical-align: middle;
+}
+
+.link-formulario-seccion .texto-enlace-g {
+    position: relative;
+    vertical-align: middle;
+}
+
+.link-formulario-seccion div {
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.banner-tamanio {
+    width: 100%;
+    cursor: pointer;
+}
+
+/******************ESTILOS FOOTER********************/
+.contenido-flotante-hostname {
+    position: absolute;
+    right: 10px;
+    font-size: 10px;
+}
+
+/******************************* Estilos Obligacion *******************************/
+#frmFlujoDeclaracion\:tblDeclaracionesAnteriores th.ui-state-default.ui-selection-column {
+    padding-left: 20px;
+}
+
+#formPresentada\:btnCambioPeriodo.ui-state-focus {
+    outline: 2px solid #4077ba;
+    border-radius: 0;
+}
+
+#formPresentada\:tblConsultaDeclaracion .ui-inputfield.ui-state-focus {
+    outline: 2px solid #4077ba;
+    padding-bottom: 0;
+}
+
+#formPresentada\:tblConsultaDeclaracion table thead tr th.ui-state-focus {
+    outline: 2px solid #4077ba;
+    border-color: #4077ba;
+    background-color: #4077ba;
+}
+
+#formPresentada\:tblConsultaDeclaracion table tr td.iconos-tabla button.ui-state-focus {
+    outline: 2px solid #4077ba;
+}
+
+#formPresentada\:tblConsultaDeclaracion\:colTipoObligacion:focus {
+    outline: 2px solid #4077ba;
+    border-color: #4077ba;
+    background-color: #4077ba;
+}
+
+#formPresentada\:tblConsultaDeclaracion .ui-selectcheckboxmenu.ui-widget.ui-state-default.ui-corner-all.ui-state-focus {
+    outline: 2px solid #4077ba;
+    border-color: #4077ba;
+    background-color: #4077ba;
+}
+
+#formPresentada\:tblConsultaDeclaracion\:colTipoObligacion .ui-selectonemenu.ui-widget.ui-state-default.ui-corner-all.ui-state-focus {
+    outline: 1px solid #4077ba;
+    border-color: #4077ba;
+    background-color: #4077ba;
+}
+
+#formPresentada\:tblConsultaDeclaracion\:colTipoObligacion .ui-selectonemenu-trigger.ui-state-default.ui-corner-right.ui-state-focus {
+    outline: 1px solid #4077ba;
+}
+
+#formPresentada\:tblConsultaDeclaracion\:colTipoObligacion .ui-selectonemenu .ui-selectonemenu-label {
+    color: #aab2bd !important;
+}
+
+/***************************** Estilos Obligacion Flujo Especial********************/
+.elemento-padre {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.elemento-hijo {
+    width: 200px;
+}
+
+.sin-saldo-de-linea {
+    white-space: nowrap;
+}
+
+.elemento-hijo input,
+.elemento-hijo .ui-selectonemenu {
+    width: 100%;
+    min-width: unset !important;
+}
+
+.mensaje-informativo label {
+    font-weight: normal;
+    vertical-align: middle;
+}
+
+.mensaje-informativo i {
+    vertical-align: middle;
+    color: #4077BA;
+}
+
+.pagina-error .mensaje {
+    margin-top: 0px !important;
+}
+
+.select-con-borde {
+    width: 90% !important;
+    border: 1px solid #aab2bd !important;
+}
+
+.select-filtro {
+    color: black;
+    background-color: white;
+}
+
+.texto-sin-negrita {
+    font-weight: normal !important;
+}
+
+.min-tamanio-185 {
+    min-width: 185px !important;
+}
+
+.min-tamanio-195 {
+    min-width: 195px !important;
+}
+
+.min-tamanio-200 {
+    min-width: 200px !important;
+}
+
+.min-tamanio-245 {
+    min-width: 245px !important;
+}
+
+.rectificaciones-edit {
+    font-weight: bold;
+    margin-left: -8px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/*******************************************************************************************/
+/* Estilos para reporte de consultas para el RDEP*/
+/*******************************************************************************************/
+.reporteConsultaRDEP {
+    width: 100%;
+    border: none;
+    border-spacing: 0px;
+    padding: 0px;
+    margin-top: 2px;
+}
+
+.reporteConsultaRDEP .cabecera-tabla {
+    background-color: #0C4597;
+    color: #fff;
+    border: 1px #C0C0C0 solid;
+    text-align: center;
+    padding: 2px;
+    border-spacing: 0px;
+}
+
+#contenido table.reporteConsultaRDEP .cabecera-tabla {
+    text-align: center;
+}
+
+#contenido table.reporteConsultaRDEP .cabecera-tabla label {
+    font-weight: bold !important;
+}
+
+.reporteConsultaRDEP tbody td,
+reporteConsultaRDEP td {
+    border-left-width: 1pt;
+    border: 1px #C0C0C0 solid;
+    text-align: center;
+}
+
+.reporteConsultaRDEP td.valor {
+    text-align: right;
+}
+
+.reporteConsultaRDEP .totalTexto {
+    text-align: left;
+}
+
+.reporteConsultaRDEP tr td {
+    margin-left: 20px;
+}
+
+.reporteConsultaRDEP label {
+    text-align: left;
+    font-weight: normal;
+}
+
+.reporteConsultaRDEP .totalValor label {
+    text-align: right;
+    font-weight: bold;
+}
+
+.reporteConsultaRDEP .totalTexto label {
+    padding-left: 20px;
+}
+
+.reporteConsultaRDEP .totalBold label {
+    font-weight: bold;
+}
+
+.ingresos-gravados {
+    background-color: #DAEEF6;
+}
+
+.ingresos-exentos {
+    background-color: #D3E9E4;
+}
+
+.gastos-iess {
+    background-color: #E7EAEE;
+}
+
+.gastos-personales {
+    background-color: #FCF8E4;
+}
+
+.retenciones {
+    background-color: #AAB2BD;
+}
